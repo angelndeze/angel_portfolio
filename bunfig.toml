@@ -1,0 +1,10 @@
+[install.cache]
+# the directory to use for the cache
+dir = "~/.bun/install/cache"
+
+# when true, don't use the global cache or cached registry metadata (same as `cache = false`).
+# Bun extracts packages to node_modules/.cache instead
+disable = false
+
+# when true, always resolve the latest versions from the registry
+disableManifest = false

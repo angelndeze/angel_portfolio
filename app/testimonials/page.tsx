@@ -1,4 +1,5 @@
 import { PageShell } from "@/components/layout/page-shell";
+import { HiringCtaSection } from "@/components/sections/hiring-cta-section";
 import { TestimonialsSection } from "@/components/sections/testimonials-section";
 import { createPageMetadata } from "@/lib/seo";
 
@@ -13,6 +14,7 @@ export default function TestimonialsPage() {
   return (
     <PageShell>
       <TestimonialsSection />
+      <HiringCtaSection />
     </PageShell>
   );
 }

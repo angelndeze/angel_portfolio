@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import {
+  ArrowUpRight,
   BookOpen,
   Calendar,
   Gift,
@@ -16,6 +17,7 @@ import {
   Zap,
 } from "lucide-react";
 import { useLocale } from "@/components/providers/locale-provider";
+import { HIRING_CONTENT } from "@/lib/data/services";
 import type { Testimonial } from "@/lib/data/testimonials";
 import {
   SERVICES_PAGE_COPY,
@@ -206,6 +208,21 @@ export function ServicesDetailView({
                 <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
                   {copy.locationDescription}
                 </p>
+                <div className="mt-5">
+                  <a
+                    href={HIRING_CONTENT.calendlyHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full bg-foreground px-5 py-2.5 text-xs font-medium tracking-[0.04em] text-background transition-opacity hover:opacity-90"
+                  >
+                    <span>
+                      {locale === "fr"
+                        ? "Planifier un premier appel gratuit"
+                        : "Schedule a first free call"}
+                    </span>
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </a>
+                </div>
               </div>
             </div>
           </section>

@@ -1,5 +1,6 @@
 import { PageShell } from "@/components/layout/page-shell";
 import { AboutSection } from "@/components/sections/about-section";
+import { HiringCtaSection } from "@/components/sections/hiring-cta-section";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata = createPageMetadata({
@@ -13,6 +14,7 @@ export default function AboutPage() {
   return (
     <PageShell>
       <AboutSection />
+      <HiringCtaSection />
     </PageShell>
   );
 }
